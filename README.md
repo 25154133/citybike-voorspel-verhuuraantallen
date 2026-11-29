@@ -19,3 +19,4 @@ RMSE = **46,99** (Support Vector Regression). XGBoost scoort 47,04. De minimumsc
 - [`CityBike_samengevoegd_pep8_v3.ipynb`](https://github.com/25154133/citybike-voorspel-verhuuraantallen/blob/main/CityBike_samengevoegd_pep8_v3.ipynb) --> het volledige notebook
 - `CityBike_samengevoegd.html` --> HTML-versie van het notebook
 - `train.csv`, `test.csv`, `sample_submission.csv` --> data van Kaggle
+- `submission_svr.csv`, `submission_xgboost.csv` --> de voorspellingen met de beste Kaggle-scores
